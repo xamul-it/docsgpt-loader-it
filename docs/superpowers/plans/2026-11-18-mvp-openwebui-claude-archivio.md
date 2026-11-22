@@ -154,3 +154,7 @@ I documenti che l'utente carica nella chat o nella cartella-progetto sono il mat
 - Modify: `eval/mvp-owui/registro.md` (sezione "Esito")
 
 - [ ] **Step 1: Sintesi.** Scrivere la sintesi: per ciascun modello tempi mediani, qualità (fatti, trappole, link) e costo per domanda; problemi incontrati durante gli aggiornamenti. Riportare i dati senza raccomandazione: i passi successivi li decide l'utente.
+
+## Da fare dopo l'MVP
+
+- **Monitoraggio** (richiesto dall'utente il 2026-11-18, rimandato): costi e token per richiesta, tempi di risposta, uso di cartelle-progetto e sorgenti, stato dei servizi. Nell'MVP bastano il registro manuale del Task 7 e la Console Anthropic.
